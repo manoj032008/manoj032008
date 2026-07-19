@@ -1,16 +1,10 @@
-## Hi there 👋
-
-<!--
-**manoj032008/manoj032008** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubus
+ercontent.com/manoj03208/manoj032008/output/github-con
+tribution-grid-snake-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubu
+sercontent.com/manoj032008/manoj032008/output/github-co
+ntribution-grid-snake.svg">
+<img alt="snake" src="https://raw.githubusercontent.com/manoj032008/manoj032008/output/github-contribution-grid-snake.svg"
+width="100%">
+</picture>
